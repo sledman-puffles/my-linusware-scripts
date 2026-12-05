@@ -1,5 +1,8 @@
 
- Wall Walk script
-loadstring(game:HttpGet("https://raw.githubusercontent.com/sledman-puffles/walk-on-walls-for-linusware/refs/heads/main/wall%20walk.lua"))()
+ Wall Walk (Not Finished, Broken)
 
-BSS script 
+loadstring(game:HttpGet("))()
+
+BSS Macro
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sledman-puffles/))()
