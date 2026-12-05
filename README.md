@@ -6,3 +6,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sledman-puffles/my-li
 BSS Macro (Not Finished, Semi-Working)
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sledman-puffles/))()
+
+Features:
+
+Auto-farm
