@@ -7,6 +7,6 @@ BSS Macro (Not Finished, Semi-Working)
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sledman-puffles/))()
 
-Features:
+Features
 
-Auto-farm
+find the chomiks esp (unreleased)
